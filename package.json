@@ -1,0 +1,8 @@
+{
+  "name": "spiltbyspilt",
+  "private": true,
+  "scripts": {
+    "dev": "shopify theme dev --store spiltbyspilt --theme-editor-sync",
+    "check": "shopify theme check"
+  }
+}

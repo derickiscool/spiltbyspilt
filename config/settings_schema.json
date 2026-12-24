@@ -57,18 +57,49 @@
     "name": "t:general.colors",
     "settings": [
       {
-        "type": "color_palette",
-        "id": "colors",
-        "default": {
-          "primary": "#1F3A5F",
-          "secondary" : "#5B4B8A",
-          "accent" : "#E9B44C",
-          "light" : "#FAFAF9",
-          "dark" : "#171717",
-          "ui" : "#E5E5E3"
         
-        }
-      },
+          "type": "color",
+          "id": "color_primary",
+          "label": "Primary",
+          "info": "Main brand color. Main buttons and primary sections.",
+          "default": "#1F3A5F"
+        },
+        {
+          "type": "color",
+          "id": "color_secondary",
+          "label": "Secondary",
+          "info": "Supports primary. Secondary sections.",
+          "default": "#5B4B8A"
+        },
+        {
+          "type": "color",
+          "id": "color_accent",
+          "label": "Accent",
+          "info": "Small highlights. Avoid putting text on it.",
+          "default": "#E9B44C"
+        },
+        {
+          "type": "color",
+          "id": "color_light",
+          "label": "Light",
+          "info": "Page background, and text on dark sections.",
+          "default": "#FAFAF9"
+        },
+        {
+          "type": "color",
+          "id": "color_dark",
+          "label": "Dark",
+          "info": "Main text, and dark section backgrounds.",
+          "default": "#171717"
+        },
+        {
+          "type": "color",
+          "id": "color_ui",
+          "label": "Lines",
+          "info": "Borders, dividers and input outlines.",
+          "default": "#E5E5E3"
+        },
+      
       {
         "type": "range",
         "id": "input_corner_radius",

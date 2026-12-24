@@ -6,7 +6,7 @@
 {% enddoc %}
 
 <div
-  class="text {{ block.settings.text_style }}"
+  class="text {{ block.settings.text_style }} text-color--{{ block.settings.text_color }}"
   style="--text-align: {{ block.settings.alignment }}"
   {{ block.shopify_attributes }}
 >
@@ -46,6 +46,21 @@
         { "value": "text--normal", "label": "t:options.text_style.normal" }
       ],
       "default": "text--title"
+    },
+    {
+      "type": "select",
+      "id": "text_color",
+      "label": "Text color",
+      "options": [
+        { "value": "auto", "label": "Auto (follows surface)" },
+        { "value": "primary", "label": "Primary" },
+        { "value": "secondary", "label": "Secondary" },
+        { "value": "accent", "label": "Accent" },
+        { "value": "light", "label": "Light" },
+        { "value": "dark", "label": "Dark" },
+        { "value": "ui", "label": "Lines" }
+      ],
+      "default": "auto"
     },
     {
       "type": "text_alignment",

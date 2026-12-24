@@ -57,49 +57,75 @@
     "name": "t:general.colors",
     "settings": [
       {
-        
-          "type": "color",
-          "id": "color_primary",
-          "label": "Primary",
-          "info": "Main brand color. Main buttons and primary sections.",
-          "default": "#1F3A5F"
-        },
-        {
-          "type": "color",
-          "id": "color_secondary",
-          "label": "Secondary",
-          "info": "Supports primary. Secondary sections.",
-          "default": "#5B4B8A"
-        },
-        {
-          "type": "color",
-          "id": "color_accent",
-          "label": "Accent",
-          "info": "Small highlights. Avoid putting text on it.",
-          "default": "#E9B44C"
-        },
-        {
-          "type": "color",
-          "id": "color_light",
-          "label": "Light",
-          "info": "Page background, and text on dark sections.",
-          "default": "#FAFAF9"
-        },
-        {
-          "type": "color",
-          "id": "color_dark",
-          "label": "Dark",
-          "info": "Main text, and dark section backgrounds.",
-          "default": "#171717"
-        },
-        {
-          "type": "color",
-          "id": "color_ui",
-          "label": "Lines",
-          "info": "Borders, dividers and input outlines.",
-          "default": "#E5E5E3"
-        },
-      
+        "type": "color",
+        "id": "color_primary",
+        "label": "Primary",
+        "info": "Main brand color. Main buttons and primary sections.",
+        "default": "#1F3A5F"
+      },
+      {
+        "type": "color",
+        "id": "color_secondary",
+        "label": "Secondary",
+        "info": "Supports primary. Secondary sections.",
+        "default": "#5B4B8A"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Accent",
+        "info": "Small highlights. Avoid putting text on it.",
+        "default": "#E9B44C"
+      },
+      {
+        "type": "color",
+        "id": "color_light",
+        "label": "Light",
+        "info": "Page background, and text on dark sections.",
+        "default": "#FAFAF9"
+      },
+      {
+        "type": "color",
+        "id": "color_dark",
+        "label": "Dark",
+        "info": "Main text, and dark section backgrounds.",
+        "default": "#171717"
+      },
+      {
+        "type": "color",
+        "id": "color_ui",
+        "label": "Lines",
+        "info": "Borders, dividers and input outlines.",
+        "default": "#E5E5E3"
+      },
+      {
+        "type": "select",
+        "id": "page_surface",
+        "label": "Page background",
+        "options": [
+          {
+            "value": "light",
+            "label": "Light (dark text)"
+          },
+          {
+            "value": "light-alt",
+            "label": "Soft accent (dark text)"
+          },
+          {
+            "value": "dark",
+            "label": "Dark (light text)"
+          },
+          {
+            "value": "primary",
+            "label": "Primary (auto text)"
+          },
+          {
+            "value": "secondary",
+            "label": "Secondary (auto text)"
+          }
+        ],
+        "default": "light"
+      },
       {
         "type": "range",
         "id": "input_corner_radius",

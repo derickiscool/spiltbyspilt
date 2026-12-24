@@ -142,3 +142,12 @@ body {
   --color-background: var(--color-secondary);
   --color-foreground: var(--color-on-secondary);
 }
+
+
+
+.text-color--primary { color: var(--color-primary); }
+.text-color--secondary { color: var(--color-secondary); }
+.text-color--accent { color: var(--color-accent); }
+.text-color--light { color: var(--color-light); }
+.text-color--dark { color: var(--color-dark); }
+.text-color--ui { color: var(--color-ui); }

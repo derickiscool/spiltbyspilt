@@ -8,5 +8,9 @@
  * ------------------------------------------------------------
  */
 {
-  "current": {}
+  "current": {
+    "spacing_density": "compact",
+    "page_surface": "light",
+    "content_for_index": []
+  }
 }

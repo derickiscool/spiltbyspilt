@@ -73,5 +73,14 @@
       "subtitle": "Subtitle",
       "normal": "Normal text"
     },
+    "surface": {
+      "label": "Surface",
+      "page": "Same as page",
+      "light": "Light (dark text)",
+      "light_alt": "Soft accent (dark text)",
+      "dark": "Dark (light text)",
+      "primary": "Primary (auto text)",
+      "secondary": "Secondary (auto text)"
+    }
   }
 }

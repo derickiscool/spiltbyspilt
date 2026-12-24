@@ -50,6 +50,27 @@
         "unit": "px",
         "label": "t:labels.page_margin",
         "default": 20
+      },
+      {
+        "type": "select",
+        "id": "spacing_density",
+        "label": "Spacing",
+        "info": "Space inside and between content on every section.",
+        "options": [
+          {
+            "value": "compact",
+            "label": "Compact"
+          },
+          {
+            "value": "default",
+            "label": "Default"
+          },
+          {
+            "value": "spacious",
+            "label": "Spacious"
+          }
+        ],
+        "default": "default"
       }
     ]
   },

@@ -26,7 +26,7 @@
     {{ content_for_header }}
   </head>
 
-  <body class="surface surface--{{ settings.page_surface }}">
+  <body class="surface surface--{{ settings.page_surface }} density--{{ settings.spacing_density }}">
     {% sections 'header-group' %}
 
     {{ content_for_layout }}

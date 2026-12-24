@@ -8,6 +8,32 @@
  * ------------------------------------------------------------
  */
 {
-  "sections": {},
-  "order": []
+  "sections": {
+    "custom_section_G6yCWx": {
+      "type": "custom-section",
+      "blocks": {
+        "text_iGDagm": {
+          "type": "text",
+          "name": "t:general.text",
+          "settings": {
+            "text": "Text",
+            "text_style": "text--title",
+            "text_color": "auto",
+            "alignment": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_iGDagm"
+      ],
+      "name": "t:general.custom_section",
+      "settings": {
+        "surface": "page"
+      }
+    }
+  },
+  "order": [
+    "custom_section_G6yCWx"
+  ]
 }

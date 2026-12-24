@@ -1,11 +1,11 @@
-<div class="custom-section full-width surface surface--{{ section.settings.surface }}">
+<div class="custom-section section full-width surface surface--{{ section.settings.surface }}">
   {% if section.settings.background_image %}
     <div class="custom-section__background">
       {{ section.settings.background_image | image_url: width: 2000 | image_tag }}
     </div>
   {% endif %}
 
-  <div class="custom-section__content">
+  <div class="section__content">
     {% content_for 'blocks' %}
   </div>
 </div>
@@ -32,13 +32,7 @@
     left: 50%;
     transform: translate(-50%, -50%);
   }
-  .custom-section__content {
-    display: grid;
-    grid-template-columns: var(--content-grid);
-  }
-  .custom-section__content > * {
-    grid-column: 2;
-  }
+
 {% endstylesheet %}
 
 {% schema %}
@@ -52,12 +46,12 @@
       "label": "Surface",
       "default": "page",
       "options": [
-        { "value": "page", "label": "Same as page" },
-        { "value": "light", "label": "Light" },
-        { "value": "light-alt", "label": "Light alt" },
-        { "value": "dark", "label": "Dark" },
-        { "value": "primary", "label": "Primary" },
-        { "value": "secondary", "label": "Secondary" }
+        { "value": "page", "label": "t:options.surface.page" },
+        { "value": "light", "label": "t:options.surface.light" },
+        { "value": "light-alt", "label": "t:options.surface.light_alt" },
+        { "value": "dark", "label": "t:options.surface.dark" },
+        { "value": "primary", "label": "t:options.surface.primary" },
+        { "value": "secondary", "label": "t:options.surface.secondary" }
       ]
     },
     {

@@ -1,4 +1,4 @@
-<div class="custom-section full-width">
+<div class="custom-section full-width surface surface--{{ section.settings.surface }}">
   {% if section.settings.background_image %}
     <div class="custom-section__background">
       {{ section.settings.background_image | image_url: width: 2000 | image_tag }}
@@ -15,6 +15,7 @@
     position: relative;
     overflow: hidden;
     width: 100%;
+    isolation: isolate;
   }
   .custom-section__background {
     position: absolute;
@@ -45,6 +46,19 @@
   "name": "t:general.custom_section",
   "blocks": [{ "type": "@theme" }],
   "settings": [
+    {
+      "type": "select",
+      "id": "surface",
+      "label": "Surface",
+      "default": "light",
+      "options": [
+        { "value": "light", "label": "Light" },
+        { "value": "light-alt", "label": "Light alt" },
+        { "value": "dark", "label": "Dark" },
+        { "value": "primary", "label": "Primary" },
+        { "value": "secondary", "label": "Secondary" }
+      ]
+    },
     {
       "type": "image_picker",
       "id": "background_image",

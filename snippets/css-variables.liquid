@@ -1,3 +1,15 @@
+{% assign primary_on_light_contrast = settings.color_primary | color_contrast: settings.color_light %}
+{% assign primary_on_dark_contrast = settings.color_primary | color_contrast: settings.color_dark %}
+{% assign color_on_primary = "--color-light" %}
+{% if primary_on_dark_contrast > primary_on_light_contrast %}
+  {% assign color_on_primary = "--color-dark" %}
+{% endif %}
+{% assign secondary_on_light_contrast = settings.color_secondary | color_contrast: settings.color_light %}
+{% assign secondary_on_dark_contrast = settings.color_secondary | color_contrast: settings.color_dark %}
+{% assign color_on_secondary = '--color-light' %}
+{% if secondary_on_dark_contrast > secondary_on_light_contrast %}
+  {% assign color_on_secondary = '--color-dark' %}
+{% endif %}
 {% style %}
   {% # Loads all font variantions with display: swap %}
   {{ settings.type_primary_font | font_face: font_display: 'swap' }}
@@ -25,6 +37,8 @@
     --color-accent-intense: color-mix(in oklch, var(--color-accent) 80%, var(--color-dark));
     --color-background: var(--color-light);
     --color-foreground: var(--color-dark);
+    --color-on-primary: var({{ color_on_primary }});
+    --color-on-secondary: var({{ color_on_secondary }});
     --style-border-radius-inputs: {{ settings.input_corner_radius }}px;
   }
 {% endstyle %}

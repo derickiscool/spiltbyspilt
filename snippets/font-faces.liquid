@@ -1,0 +1,15 @@
+{% doc %}
+Loads one font in 4 versions: normal, italic, bold and bold italic.
+    @param {font} font - The font picked in Theme settings
+    
+    @example
+    {% render 'font-faces', font: settings.font_body %}
+
+
+{% enddoc %}
+
+{% assign bold = font | font_modify: 'weight', 'bold' %}
+{{ font | font_face: font_display: 'swap' }}
+{{ font | font_modify: 'style', 'italic' | font_face: font_display: 'swap' }}
+{{ bold | font_face: font_display: 'swap' }}
+{{ bold | font_modify: 'style', 'italic' | font_face: font_display: 'swap' }}

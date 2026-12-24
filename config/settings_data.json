@@ -9,6 +9,7 @@
  */
 {
   "current": {
+    "font_heading": "serif",
     "spacing_density": "compact",
     "page_surface": "light",
     "content_for_index": []

@@ -12,11 +12,33 @@
     "custom_section_G6yCWx": {
       "type": "custom-section",
       "blocks": {
+        "text_Y4We99": {
+          "type": "text",
+          "name": "t:general.text",
+          "settings": {
+            "text": "Normal",
+            "text_style": "text--normal",
+            "text_color": "auto",
+            "alignment": "left"
+          },
+          "blocks": {}
+        },
+        "text_WAwinB": {
+          "type": "text",
+          "name": "t:general.text",
+          "settings": {
+            "text": "Subtitle",
+            "text_style": "text--subtitle",
+            "text_color": "auto",
+            "alignment": "left"
+          },
+          "blocks": {}
+        },
         "text_iGDagm": {
           "type": "text",
           "name": "t:general.text",
           "settings": {
-            "text": "Text",
+            "text": "Title",
             "text_style": "text--title",
             "text_color": "auto",
             "alignment": "left"
@@ -25,6 +47,8 @@
         }
       },
       "block_order": [
+        "text_Y4We99",
+        "text_WAwinB",
         "text_iGDagm"
       ],
       "name": "t:general.custom_section",

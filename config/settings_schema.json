@@ -16,9 +16,24 @@
       },
       {
         "type": "font_picker",
-        "id": "type_primary_font",
-        "default": "work_sans_n4",
-        "label": "t:general.primary"
+        "id": "font_heading",
+        "label": "Heading font",
+        "info": "Titles and headings.",
+        "default": "work_sans_n7"
+      },
+      {
+        "type": "font_picker",
+        "id": "font_body",
+        "label": "Body font",
+        "info": "Paragraphs and everything else.",
+        "default": "work_sans_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "font_accent",
+        "label": "Accent font",
+        "info": "Small labels and details.",
+        "default": "work_sans_n5"
       }
     ]
   },

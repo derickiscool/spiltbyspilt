@@ -57,16 +57,17 @@
     "name": "t:general.colors",
     "settings": [
       {
-        "type": "color",
-        "id": "background_color",
-        "default": "#FFFFFF",
-        "label": "t:labels.background"
-      },
-      {
-        "type": "color",
-        "id": "foreground_color",
-        "default": "#333333",
-        "label": "t:labels.foreground"
+        "type": "color_palette",
+        "id": "colors",
+        "default": {
+          "primary": "#1F3A5F",
+          "secondary" : "#5B4B8A",
+          "accent" : "#E9B44C",
+          "light" : "#FAFAF9",
+          "dark" : "#171717",
+          "ui" : "#E5E5E3"
+        
+        }
       },
       {
         "type": "range",
